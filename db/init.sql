@@ -32,7 +32,7 @@ INSERT INTO gadgets (name, brand, category, price, stock, description, image_url
 ('AirPods Pro 2', 'Apple', 'Audio', 249.00, 50, 'Active noise cancellation, adaptive audio.', 'https://images.unsplash.com/photo-1606841837239-c5a1a4a07af7?w=500')
 ON CONFLICT DO NOTHING;
 
--- Demo user (password: demo1234 — BCrypt hash pre-computed)
+-- Demo user (password: demo1234)
 INSERT INTO users (email, password_hash, name) VALUES
-('demo@gadgethub.com', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'Demo User')
+('demo@gadgethub.com', '$2a$10$AOAHVC6lSsHbw3trUi2CvOxFPv/z51LVi9adHSX0zDGIWgf/M/xty', 'Demo User')
 ON CONFLICT (email) DO NOTHING;
